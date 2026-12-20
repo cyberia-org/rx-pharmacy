@@ -13,37 +13,37 @@
 
 | Component / Language | Files | Total Lines | Blank | Comments | SLOC |
 | :--- | ---: | ---: | ---: | ---: | ---: |
-| Web Frontend (`web/`) | 3 | 184 | 7 | 2 | **175** |
+| Web Frontend (`web/`) | 3 | 195 | 7 | 2 | **186** |
 | Rust (`crates/*`) | 4 | 194 | 22 | 5 | **167** |
 | Manifests, CI & Scripts | 3 | 66 | 6 | 0 | **60** |
 | Markdown Docs | 4 | 39 | 9 | 0 | **30** |
 | Other Config | 2 | 25 | 4 | 0 | **21** |
-| **Code, Configs & Build Subtotal** | **10** | — | — | — | **402** |
-| **All Tracked Text Total** | **16** | — | — | — | **453** |
+| **Code, Configs & Build Subtotal** | **10** | — | — | — | **413** |
+| **All Tracked Text Total** | **16** | — | — | — | **464** |
 
 ---
 
 ## 2. COCOMO II.2000 & COCOMO 81 Estimates (USD & INR)
 
-### A. Code, Configs & Build Only ($K = 0.402$)
+### A. Code, Configs & Build Only ($K = 0.413$)
 
 | Model | $K$ | Effort $E$ (PM) | Hours (@152h) | Schedule $T$ (mo) | Team $P$ | Est. Cost (USD) | Est. Cost (INR) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Basic COCOMO 81 — Organic | 0.402 | 0.92 | 140.1 | 2.42 | 0.38 | **$10,377** | **8,82,060** |
-| Basic COCOMO 81 — Semi-Detached | 0.402 | 1.08 | 164.3 | 2.57 | 0.42 | **$12,170** | **10,34,436** |
-| COCOMO II.2000 — Nominal | 0.402 | 1.08 | 164.0 | 3.76 | 0.29 | **$12,149** | **10,32,676** |
-| COCOMO II.2000 — Classical Calibrated | 0.402 | 0.54 | 81.5 | 3.04 | 0.18 | **$6,032** | **5,12,741** |
-| COCOMO II.2000 — AI-Tools Calibrated | 0.402 | 0.25 | 38.2 | 2.46 | 0.10 | **$2,831** | **2,40,594** |
+| Basic COCOMO 81 — Organic | 0.413 | 0.95 | 144.1 | 2.45 | 0.39 | **$10,676** | **9,07,419** |
+| Basic COCOMO 81 — Semi-Detached | 0.413 | 1.11 | 169.4 | 2.60 | 0.43 | **$12,543** | **10,66,190** |
+| COCOMO II.2000 — Nominal | 0.413 | 1.11 | 169.0 | 3.80 | 0.29 | **$12,515** | **10,63,792** |
+| COCOMO II.2000 — Classical Calibrated | 0.413 | 0.55 | 83.7 | 3.06 | 0.18 | **$6,202** | **5,27,135** |
+| COCOMO II.2000 — AI-Tools Calibrated | 0.413 | 0.26 | 39.2 | 2.48 | 0.10 | **$2,905** | **2,46,926** |
 
-### B. All Tracked Text ($K = 0.453$)
+### B. All Tracked Text ($K = 0.464$)
 
 | Model | $K$ | Effort $E$ (PM) | Hours (@152h) | Schedule $T$ (mo) | Team $P$ | Est. Cost (USD) | Est. Cost (INR) |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Basic COCOMO 81 — Organic | 0.453 | 1.04 | 158.8 | 2.54 | 0.41 | **$11,764** | **9,99,916** |
-| Basic COCOMO 81 — Semi-Detached | 0.453 | 1.24 | 187.8 | 2.69 | 0.46 | **$13,912** | **11,82,498** |
-| COCOMO II.2000 — Nominal | 0.453 | 1.23 | 187.1 | 3.92 | 0.31 | **$13,854** | **11,77,627** |
-| COCOMO II.2000 — Classical Calibrated | 0.453 | 0.61 | 92.1 | 3.15 | 0.19 | **$6,818** | **5,79,559** |
-| COCOMO II.2000 — AI-Tools Calibrated | 0.453 | 0.28 | 42.9 | 2.54 | 0.11 | **$3,175** | **2,69,896** |
+| Basic COCOMO 81 — Organic | 0.464 | 1.07 | 162.9 | 2.57 | 0.42 | **$12,064** | **10,25,426** |
+| Basic COCOMO 81 — Semi-Detached | 0.464 | 1.27 | 193.0 | 2.72 | 0.47 | **$14,291** | **12,14,705** |
+| COCOMO II.2000 — Nominal | 0.464 | 1.26 | 192.1 | 3.95 | 0.32 | **$14,225** | **12,09,112** |
+| COCOMO II.2000 — Classical Calibrated | 0.464 | 0.62 | 94.4 | 3.18 | 0.20 | **$6,988** | **5,93,997** |
+| COCOMO II.2000 — AI-Tools Calibrated | 0.464 | 0.29 | 43.9 | 2.56 | 0.11 | **$3,249** | **2,76,200** |
 
 ---
 
@@ -51,10 +51,10 @@
 
 | Key Metric | Code & Configs Only | All Tracked Text |
 | :--- | ---: | ---: |
-| **Codebase Size** | **402 SLOC** (`10` files) | **453 SLOC** (`16` files) |
-| **COCOMO II.2000 — Nominal** | **1.08 PM** · 3.76 mo · **$12,149** (`10,32,676 INR`) | 1.23 PM · 3.92 mo · **$13,854** (`11,77,627 INR`) |
-| **COCOMO II.2000 — Classical Calibrated** | **0.54 PM** · 3.04 mo · **$6,032** (`5,12,741 INR`) | 0.61 PM · 3.15 mo · **$6,818** (`5,79,559 INR`) |
-| **COCOMO II.2000 — AI-Tools Calibrated** | **0.25 PM** · 2.46 mo · **$2,831** (`2,40,594 INR`) | 0.28 PM · 2.54 mo · **$3,175** (`2,69,896 INR`) |
+| **Codebase Size** | **413 SLOC** (`10` files) | **464 SLOC** (`16` files) |
+| **COCOMO II.2000 — Nominal** | **1.11 PM** · 3.80 mo · **$12,515** (`10,63,792 INR`) | 1.26 PM · 3.95 mo · **$14,225** (`12,09,112 INR`) |
+| **COCOMO II.2000 — Classical Calibrated** | **0.55 PM** · 3.06 mo · **$6,202** (`5,27,135 INR`) | 0.62 PM · 3.18 mo · **$6,988** (`5,93,997 INR`) |
+| **COCOMO II.2000 — AI-Tools Calibrated** | **0.26 PM** · 2.48 mo · **$2,905** (`2,46,926 INR`) | 0.29 PM · 2.56 mo · **$3,249** (`2,76,200 INR`) |
 
 ---
 
@@ -62,7 +62,7 @@
 
 | Cost Scenario | LLM Share (USD / INR) | HW Depr. (USD / INR) | Total Direct (USD) | Total Direct (INR) | vs. Classical | vs. AI-Tools | Direct Savings |
 | :--- | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| 1-Month Actual Sprint (3.7% pro-rata HW) | $13 / 1,102 | $1 / 82 | **$14** | **1,183** | **433x** | **203x** | 99.51% |
-| COCOMO II.2000 AI-Tools (2.46 mo, full 2 laptops) | $13 / 1,102 | $64 / 5,462 | **$77** | **6,563** | **78x** | **37x** | 97.27% |
-| COCOMO II.2000 Classical (3.04 mo, full 2 laptops) | $13 / 1,102 | $79 / 6,750 | **$92** | **7,852** | **65x** | **31x** | 96.74% |
-| Full 100% CapEx Upper Bound (3.7% of $941 / 80,000 INR) | $13 / 1,102 | $35 / 2,938 | **$48** | **4,039** | **127x** | **60x** | 98.32% |
+| 1-Month Actual Sprint (3.8% pro-rata HW) | $13 / 1,131 | $1 / 84 | **$14** | **1,214** | **434x** | **203x** | 99.51% |
+| COCOMO II.2000 AI-Tools (2.48 mo, full 2 laptops) | $13 / 1,131 | $65 / 5,503 | **$78** | **6,634** | **79x** | **37x** | 97.31% |
+| COCOMO II.2000 Classical (3.06 mo, full 2 laptops) | $13 / 1,131 | $80 / 6,807 | **$93** | **7,938** | **66x** | **31x** | 96.79% |
+| Full 100% CapEx Upper Bound (3.8% of $941 / 80,000 INR) | $13 / 1,131 | $35 / 3,015 | **$49** | **4,146** | **127x** | **60x** | 98.32% |
