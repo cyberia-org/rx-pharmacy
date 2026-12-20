@@ -1,0 +1,8 @@
+[package]
+name = "rx-core"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Core pharmacy catalog and listing metadata for RX Pharmacy, Durgapur"
+
+[dependencies]
