@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>COCOMO II.2000 Report — RX Pharmacy</title>
+  <style>
+    :root { --bg:#0b0f17; --card:#121826; --border:#232c3f; --text:#e6edf7; --muted:#9fb0c9; --accent:#5eead4; --hi:#16243a; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif; background:var(--bg); color:var(--text); line-height:1.55; }
+    .wrap { max-width:1060px; margin:0 auto; padding:2rem 1.25rem 3.5rem; }
+    a { color:var(--accent); text-decoration:none; } a:hover { text-decoration:underline; }
+    .nav { display:flex; flex-wrap:wrap; justify-content:space-between; gap:1rem; margin-bottom:1.5rem; font-size:.92rem; }
+    .card { background:var(--card); border:1px solid var(--border); border-radius:12px; padding:1.25rem; margin-bottom:1.25rem; }
+    h1 { margin:.2rem 0 .5rem; font-size:1.65rem; }
+    h2 { margin:1.6rem 0 .7rem; font-size:1.18rem; color:var(--accent); }
+    p.sub { color:var(--muted); margin:.25rem 0 1rem; }
+    .table-wrap { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:.9rem; }
+    th, td { padding:.55rem .65rem; border-bottom:1px solid var(--border); text-align:left; }
+    th { color:var(--muted); font-weight:600; white-space:nowrap; }
+    .num { text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }
+    tr.highlight { background:var(--hi); }
+    code { background:#1b2335; padding:.12rem .35rem; border-radius:4px; font-size:.86em; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="nav">
+      <a href="./index.html">&larr; Back to RX Pharmacy</a>
+      <a href="https://github.com/cyberia-org/rx-pharmacy/blob/main/docs/COCOMO-2000-REPORT.md" target="_blank" rel="noopener">View Markdown Report on GitHub &rarr;</a>
+    </div>
+
+    <div class="card">
+      <h1>COCOMO II.2000 &amp; COCOMO 81 Engineering Report</h1>
+      <p class="sub"><strong>RX Pharmacy</strong> (<code>cyberia-org/rx-pharmacy</code>) &middot; Rust + WebAssembly (GitHub Pages) &middot; Exchange rate: <code>85 INR = 1 USD</code></p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Executive Metric</th><th class="num">Code &amp; Configs Only</th><th class="num">All Tracked Text</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Codebase Size</strong></td><td class="num"><strong>413 SLOC</strong> (10 files)</td><td class="num"><strong>464 SLOC</strong> (16 files)</td></tr>
+            <tr><td><strong>COCOMO II.2000 &mdash; Nominal</strong></td><td class="num">1.11 PM &middot; 3.80 mo &middot; <strong>$12,515</strong> (10,63,792 INR)</td><td class="num">1.26 PM &middot; 3.95 mo &middot; <strong>$14,225</strong> (12,09,112 INR)</td></tr>
+            <tr><td><strong>COCOMO II.2000 &mdash; Classical Calibrated</strong></td><td class="num">0.55 PM &middot; 3.06 mo &middot; <strong>$6,202</strong> (5,27,135 INR)</td><td class="num">0.62 PM &middot; 3.18 mo &middot; <strong>$6,988</strong> (5,93,997 INR)</td></tr>
+            <tr class="highlight"><td><strong>COCOMO II.2000 &mdash; AI-Tools Calibrated</strong></td><td class="num">0.26 PM &middot; 2.48 mo &middot; <strong>$2,905</strong> (2,46,926 INR)</td><td class="num">0.29 PM &middot; 2.56 mo &middot; <strong>$3,249</strong> (2,76,200 INR)</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h2>1. Source Lines of Code (SLOC) Breakdown</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Component / Language</th><th class="num">Files</th><th class="num">Total</th><th class="num">Blank</th><th class="num">Comments</th><th class="num">SLOC</th></tr></thead>
+        <tbody>
+            <tr><td>Web Frontend (`web/`)</td><td class="num">3</td><td class="num">195</td><td class="num">7</td><td class="num">2</td><td class="num"><strong>186</strong></td></tr>
+            <tr><td>Rust (`crates/*`)</td><td class="num">4</td><td class="num">194</td><td class="num">22</td><td class="num">5</td><td class="num"><strong>167</strong></td></tr>
+            <tr><td>Manifests, CI &amp; Scripts</td><td class="num">3</td><td class="num">66</td><td class="num">6</td><td class="num">0</td><td class="num"><strong>60</strong></td></tr>
+            <tr><td>Markdown Docs</td><td class="num">4</td><td class="num">39</td><td class="num">9</td><td class="num">0</td><td class="num"><strong>30</strong></td></tr>
+            <tr><td>Other Config</td><td class="num">2</td><td class="num">25</td><td class="num">4</td><td class="num">0</td><td class="num"><strong>21</strong></td></tr>
+          <tr class="highlight"><td><strong>Code, Configs &amp; Build Subtotal</strong></td><td class="num"><strong>10</strong></td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num"><strong>413</strong></td></tr>
+          <tr><td><strong>All Tracked Text Total</strong></td><td class="num"><strong>16</strong></td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num">&mdash;</td><td class="num"><strong>464</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>2. COCOMO II.2000 &amp; COCOMO 81 Estimates &mdash; Code &amp; Configs (K = 0.413 KSLOC)</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Model</th><th class="num">K</th><th class="num">Effort (PM)</th><th class="num">Hours (@152h)</th><th class="num">Schedule (mo)</th><th class="num">Team</th><th class="num">Cost (USD)</th><th class="num">Cost (INR)</th></tr></thead>
+        <tbody>
+            <tr><td>Basic COCOMO 81 — Organic</td><td class="num">0.413</td><td class="num">0.95</td><td class="num">144.1</td><td class="num">2.45</td><td class="num">0.39</td><td class="num"><strong>$10,676</strong></td><td class="num"><strong>9,07,419</strong></td></tr>
+            <tr><td>Basic COCOMO 81 — Semi-Detached</td><td class="num">0.413</td><td class="num">1.11</td><td class="num">169.4</td><td class="num">2.60</td><td class="num">0.43</td><td class="num"><strong>$12,543</strong></td><td class="num"><strong>10,66,190</strong></td></tr>
+            <tr><td>COCOMO II.2000 — Nominal</td><td class="num">0.413</td><td class="num">1.11</td><td class="num">169.0</td><td class="num">3.80</td><td class="num">0.29</td><td class="num"><strong>$12,515</strong></td><td class="num"><strong>10,63,792</strong></td></tr>
+            <tr><td>COCOMO II.2000 — Classical Calibrated</td><td class="num">0.413</td><td class="num">0.55</td><td class="num">83.7</td><td class="num">3.06</td><td class="num">0.18</td><td class="num"><strong>$6,202</strong></td><td class="num"><strong>5,27,135</strong></td></tr>
+            <tr class="highlight"><td>COCOMO II.2000 — AI-Tools Calibrated</td><td class="num">0.413</td><td class="num">0.26</td><td class="num">39.2</td><td class="num">2.48</td><td class="num">0.10</td><td class="num"><strong>$2,905</strong></td><td class="num"><strong>2,46,926</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>3. COCOMO II.2000 &amp; COCOMO 81 Estimates &mdash; All Tracked Text (K = 0.464 KSLOC)</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Model</th><th class="num">K</th><th class="num">Effort (PM)</th><th class="num">Hours (@152h)</th><th class="num">Schedule (mo)</th><th class="num">Team</th><th class="num">Cost (USD)</th><th class="num">Cost (INR)</th></tr></thead>
+        <tbody>
+            <tr><td>Basic COCOMO 81 — Organic</td><td class="num">0.464</td><td class="num">1.07</td><td class="num">162.9</td><td class="num">2.57</td><td class="num">0.42</td><td class="num"><strong>$12,064</strong></td><td class="num"><strong>10,25,426</strong></td></tr>
+            <tr><td>Basic COCOMO 81 — Semi-Detached</td><td class="num">0.464</td><td class="num">1.27</td><td class="num">193.0</td><td class="num">2.72</td><td class="num">0.47</td><td class="num"><strong>$14,291</strong></td><td class="num"><strong>12,14,705</strong></td></tr>
+            <tr><td>COCOMO II.2000 — Nominal</td><td class="num">0.464</td><td class="num">1.26</td><td class="num">192.1</td><td class="num">3.95</td><td class="num">0.32</td><td class="num"><strong>$14,225</strong></td><td class="num"><strong>12,09,112</strong></td></tr>
+            <tr><td>COCOMO II.2000 — Classical Calibrated</td><td class="num">0.464</td><td class="num">0.62</td><td class="num">94.4</td><td class="num">3.18</td><td class="num">0.20</td><td class="num"><strong>$6,988</strong></td><td class="num"><strong>5,93,997</strong></td></tr>
+            <tr class="highlight"><td>COCOMO II.2000 — AI-Tools Calibrated</td><td class="num">0.464</td><td class="num">0.29</td><td class="num">43.9</td><td class="num">2.56</td><td class="num">0.11</td><td class="num"><strong>$3,249</strong></td><td class="num"><strong>2,76,200</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h2>4. Methodology &amp; Calibration Equations</h2>
+    <div class="card">
+      <p>Post-Architecture equations (Boehm et al., 2000): <code>E = 2.94 &middot; K^E_exp &middot; EAF</code>, <code>T = 3.67 &middot; E^F</code>, <code>P = E / T</code>, <code>Cost_USD = E &middot; $11,257.20</code>, <code>Cost_INR = Cost_USD &times; 85</code>.</p>
+      <ul>
+        <li><strong>Nominal:</strong> <code>&Sigma;SF = 18.97</code>, <code>E_exp = 1.0997</code>, <code>F = 0.31794</code>, <code>EAF = 1.000000</code></li>
+        <li><strong>Classical Calibrated:</strong> <code>&Sigma;SF = 11.56</code>, <code>E_exp = 1.0256</code>, <code>F = 0.30312</code>, <code>EAF = 0.464095</code></li>
+        <li><strong>AI-Tools Calibrated:</strong> <code>&Sigma;SF = 5.22</code>, <code>E_exp = 0.9622</code>, <code>F = 0.29044</code>, <code>EAF = 0.205543</code> (<code>TOOL = Very High</code>)</li>
+      </ul>
+    </div>
+
+    <h2>5. AI Tools (Pro LLM) &amp; 2-Laptop Depreciation Direct Cost (USD &amp; INR)</h2>
+    <div class="card table-wrap">
+      <table>
+        <thead><tr><th>Cost Scenario</th><th class="num">LLM Share (USD / INR)</th><th class="num">HW Depr. (USD / INR)</th><th class="num">Total (USD)</th><th class="num">Total (INR)</th><th class="num">vs. Classical</th><th class="num">vs. AI-Tools</th><th class="num">Savings</th></tr></thead>
+        <tbody>
+<tr class="highlight"><td>1-Month Actual Sprint (3.8% pro-rata HW)</td><td class="num">$13 / 1,131</td><td class="num">$1 / 84</td><td class="num"><strong>$14</strong></td><td class="num"><strong>1,214</strong></td><td class="num"><strong>434x</strong></td><td class="num"><strong>203x</strong></td><td class="num">99.51%</td></tr>
+<tr><td>COCOMO II.2000 AI-Tools (2.48 mo, full 2 laptops)</td><td class="num">$13 / 1,131</td><td class="num">$65 / 5,503</td><td class="num"><strong>$78</strong></td><td class="num"><strong>6,634</strong></td><td class="num"><strong>79x</strong></td><td class="num"><strong>37x</strong></td><td class="num">97.31%</td></tr>
+<tr><td>COCOMO II.2000 Classical (3.06 mo, full 2 laptops)</td><td class="num">$13 / 1,131</td><td class="num">$80 / 6,807</td><td class="num"><strong>$93</strong></td><td class="num"><strong>7,938</strong></td><td class="num"><strong>66x</strong></td><td class="num"><strong>31x</strong></td><td class="num">96.79%</td></tr>
+<tr><td>Full 100% CapEx Upper Bound (3.8% of $941 / 80,000 INR)</td><td class="num">$13 / 1,131</td><td class="num">$35 / 3,015</td><td class="num"><strong>$49</strong></td><td class="num"><strong>4,146</strong></td><td class="num"><strong>127x</strong></td><td class="num"><strong>60x</strong></td><td class="num">98.32%</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+<!-- BEGIN_BRAIN_DATA_ADDENDUM_HTML -->
+<section id="brain-data-addendum" class="card" style="max-width:1060px;margin:1.25rem auto;padding:1.25rem;border:1px solid rgba(128,128,128,0.28);border-radius:12px;">
+  <h2 style="margin-top:0;">Antigravity Brain Data &amp; AI Session Telemetry</h2>
+  <p class="sub">Measured from <code>.gemini/antigravity-cli/brain</code> across <strong>3</strong> session(s) for <a href="https://github.com/cyberia-org/rx-pharmacy" target="_blank" rel="noopener"><code>cyberia-org/rx-pharmacy</code></a> (300 KB on GitHub).</p>
+  <div class="table-wrap" style="overflow-x:auto;">
+    <table style="width:100%;border-collapse:collapse;">
+      <thead><tr><th>Metric</th><th class="num" style="text-align:right;">Value</th></tr></thead>
+      <tbody>
+        <tr><td>Deduplicated Brain Data</td><td class="num" style="text-align:right;"><strong>1.07 MB</strong> (1,095.0 KB)</td></tr>
+        <tr><td>Raw Brain On-Disk Footprint</td><td class="num" style="text-align:right;">1.58 MB</td></tr>
+        <tr><td>Estimated AI Tokens (<code>chars / 4</code>)</td><td class="num" style="text-align:right;"><strong>33,596</strong></td></tr>
+        <tr><td>Recorded Tool Calls</td><td class="num" style="text-align:right;">0</td></tr>
+        <tr><td>Brain Density (<code>KB / Code SLOC</code>)</td><td class="num" style="text-align:right;">2.65 KB/SLOC</td></tr>
+        <tr><td>COCOMO II.2000 AI-Tools Calibrated Cost</td><td class="num" style="text-align:right;"><strong>$2,905</strong> (2,46,926 INR)</td></tr>
+        <tr class="highlight"><td>Brain-Weighted Pro LLM Allocation (1.26%)</td><td class="num" style="text-align:right;"><strong>$4</strong> (377 INR)</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+<!-- END_BRAIN_DATA_ADDENDUM_HTML -->
+</body>
+</html>

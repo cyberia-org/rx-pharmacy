@@ -1,0 +1,17 @@
+{
+  "name": "rx-wasm",
+  "type": "module",
+  "description": "WebAssembly bindings for RX Pharmacy landing page",
+  "version": "0.1.0",
+  "license": "MIT",
+  "files": [
+    "rx_wasm_bg.wasm",
+    "rx_wasm.js",
+    "rx_wasm.d.ts"
+  ],
+  "main": "rx_wasm.js",
+  "types": "rx_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}
